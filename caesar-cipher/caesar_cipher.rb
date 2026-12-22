@@ -3,10 +3,10 @@
 def caesar_cipher(string, shift)
     result = ""
     string.each_char do |char|
-        if ("a".."z").include?(char)
-            position = char.ord - 'a'.ord
-            new_position = (position + shift) % 26
-            new_char = (new_position + 'a'.ord).chr
+        if  ("a".."z").include?(char)
+          position = char.ord - 'a'.ord
+          new_position = (position + shift) % 26
+          new_char = (new_position + 'a'.ord).chr
         elsif ("A".."Z").include?(char)
             position = char.ord - 'A'.ord
             new_position = (position + shift) % 26
